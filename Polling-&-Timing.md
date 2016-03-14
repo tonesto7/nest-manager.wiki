@@ -47,7 +47,7 @@ This is the the Delay used when changing temp manually from thermostat device. T
 
 ----------
 
-#### 5. Only Update Children on New Data
+#### Only Update Children on New Data
 There is a toggle that will allow you to set the poller to only update child devices when new/changed data is received from the Nest API.  This is here to reduce the load slightly on SmartThings.
 
 * *The default value is Off*
