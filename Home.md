@@ -20,6 +20,15 @@
 
 -----------
 
+### Device Preferences
+[Device Preferences](https://github.com/tonesto7/st-nest-unofficial/wiki/Device-Preferences)
+
+-----------
+
+### Presence Automation
+[Presence Automation](https://github.com/tonesto7/st-nest-unofficial/wiki/Presence Automation)
+
+-----------
 ### Diagnostic Preferences
 [Diagnostic Preferences](https://github.com/tonesto7/st-nest-unofficial/wiki/Diagnostics)
 
