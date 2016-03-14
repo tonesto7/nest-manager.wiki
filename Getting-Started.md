@@ -1,0 +1,40 @@
+##Getting Started
+
+
+#### 1. Logging In and Selecting Your Devices
+* Click on ___Nest Login___
+
+	<img src="https://raw.githubusercontent.com/tonesto7/nest-manager/master/Images/Screenshots/App/login_page_trimmed.jpg" width="330" height="500">
+
+* Click on __Continue__
+
+	<img src="https://raw.githubusercontent.com/tonesto7/nest-manager/master/Images/Screenshots/App/wwn_disclaimer_1.png" width="281" height="500"><img src="https://raw.githubusercontent.com/tonesto7/nest-manager/master/Images/Screenshots/App/wwn_disclaimer_2.png" width="281" height="500">
+
+* Enter your _Nest Login Credentials_ and press __Sign In__
+
+	<img src="https://raw.githubusercontent.com/tonesto7/nest-manager/master/Images/Screenshots/App/wwn_login_page.png" width="281" height="500">
+	
+* If you see this page then you successfully generate a token and are go to go.
+
+	<img src="https://raw.githubusercontent.com/tonesto7/nest-manager/master/Images/Screenshots/App/wwn_connected_page.png" width="281" height="500">
+	
+* Press __Done__ to proceed
+
+----------
+
+#### 2. Selecting your Devices
+* You should be shown a page with the structures/locations found on your account.
+* Select the location to add.
+
+___(FYI: Only one location per Manager Install is supported at this time)___
+
+   <img src="https://raw.githubusercontent.com/tonesto7/nest-manager/master/Images/Screenshots/App/main_page_newInst_trimmed.jpg" width="350" height="500">
+
+
+* Once the location is selected you will see two inputs with a count of thermostats and protects that were discovered.
+
+ <img src="https://raw.githubusercontent.com/tonesto7/nest-manager/master/Images/Screenshots/App/main_page_dev_selected.png" width="281" height="500">
+
+* Press __Done__ and your devices will be install and you will be returned back to the marketplace list.
+
+----------
