@@ -32,9 +32,12 @@ ___(FYI: Only one location per Manager Install is supported at this time)___
 
 
 * Once the location is selected you will see two inputs with a count of thermostats and protects that were discovered.
+* Right below the two inputs will be a Toggle to **Use Nest as Presence Device**.
 
- <img src="https://raw.githubusercontent.com/tonesto7/nest-manager/master/Images/Screenshots/App/main_page_dev_selected.png" width="281" height="500">
+	**This will install a seperate device thats sole purpose is to behave like a presence sensor. It is based on your nest locations Home/Away status.** 
 
-* Press __Done__ and your devices will be install and you will be returned back to the marketplace list.
+ 	<img src="https://raw.githubusercontent.com/tonesto7/nest-manager/master/Images/Screenshots/App/main_page_1.png" width="281" height="500">
+
+* Press __Done__ and your devices will be installed and you will be returned back to the marketplace list.
 
 ----------
