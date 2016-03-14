@@ -20,7 +20,7 @@ If notifications are active.  It will not send them during the times and days se
 	* A Specific Time
 	* Sunrise
 	* Sunset
- 
+* You can also use Modes to activate quiet time 
 ----------
 
 #### Missed Poll Notifications
