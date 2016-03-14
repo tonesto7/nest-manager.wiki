@@ -26,7 +26,7 @@
 -----------
 
 ### Presence Automation
-[Presence Automation](https://github.com/tonesto7/st-nest-unofficial/wiki/Presence Automation)
+[Presence Automation](https://github.com/tonesto7/nest-manager/wiki/Presence-Automation)
 
 -----------
 ### Diagnostic Preferences
